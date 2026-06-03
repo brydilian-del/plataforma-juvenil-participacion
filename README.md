@@ -19,6 +19,24 @@ eglas de cuidado: -no utilizar datos reales
  importancia de Git: 
  por que Git permite registrar cambios del proyecto y revisar que se modificoen cada momento.
 
+nombre del estudiante : Brydi karina obando portillo
+
+nombre de la plataforma:  
+plataforma juvenil de participacion 
+
+proposito:
+aprende como la tecnologia puede apoyar ejercicios pedagogicos de participacion juvenil,transparencia y trazabilidad.
+
+reglas de cuidado:
+-no utilizar datos reales
+-no usar cedula
+-no usar informacion sensible
+-no usar nombres de candidatos reales 
+-no presentar resultados como oficiales
+
+importancia de Git:
+por que Git permite registrar cambios del proyecto y revisar que se modificoen cada momento.
+
 Este proyecto es únicamente académico.
 
 No corresponde a una elección real.
