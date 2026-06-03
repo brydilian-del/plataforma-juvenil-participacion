@@ -1,8 +1,23 @@
+nombre del estudiante : Brydi karina obando portillo
+
+nombre de la plataforma:
+plataforma juvenil de participación
+
+Proposito: aprende como la tecnología puede apoyar ejercicios pedagógicos de participación juvenil, transparencia y trazabilidad.
+
 # Plataforma Juvenil de Participación
 
 Este repositorio será utilizado para construir progresivamente un proyecto pedagógico sobre participación juvenil, transparencia, control ciudadano y tecnología.
 
 ## Advertencia
+eglas de cuidado: -no utilizar datos reales
+ -No usar cedula 
+ -no usar información sensible 
+ -no usar nombres de candidatos reales 
+ -no presentar resultados como oficiales
+
+ importancia de Git: 
+ por que Git permite registrar cambios del proyecto y revisar que se modificoen cada momento.
 
 Este proyecto es únicamente académico.
 
